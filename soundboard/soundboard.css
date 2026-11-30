@@ -18,7 +18,7 @@ body {
    font-size: 25px;
    font-family: inter-semibold;
    color: white;
-   background-color: rgb(60, 28, 112);
+   background-color: radial-gradient(circle, purple, blue);
    border-color: white;
    border-width: 0.5px;
    box-shadow: none;
