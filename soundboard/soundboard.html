@@ -90,6 +90,9 @@
   <button class="button row" onclick="playSus()">Among Us round start</button>
 <audio id="sus" src="sus.mp3"></audio>
 
+   <button class="button row" onclick="playHead()">And then, my head hit the wall</button>
+<audio id="head" src="head.mp3"></audio>
+
 
   
 
@@ -124,6 +127,7 @@
   const rarAudio = document.getElementById('rar');
   const oghAudio = document.getElementById('ogh');
   const susAudio = document.getElementById('sus');
+  const headAudio = document.getElementById('head');
   
   
   function playFahhh() {
@@ -211,6 +215,10 @@
   function playSus() {
     susAudio.play();
   }
+  function playHead() {
+    headAudio.play();
+  }
+  
   
   
   
