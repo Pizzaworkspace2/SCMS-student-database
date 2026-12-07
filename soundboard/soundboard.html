@@ -93,6 +93,9 @@
    <button class="button row" onclick="playHead()">And then, my head hit the wall</button>
 <audio id="head" src="head.mp3"></audio>
 
+  <button class="button row" onclick="playTacobell()">Taco Bell</button>
+<audio id="tacobell" src="tacobell.mp3"></audio>
+
 
   
 
@@ -128,6 +131,7 @@
   const oghAudio = document.getElementById('ogh');
   const susAudio = document.getElementById('sus');
   const headAudio = document.getElementById('head');
+  const tacobellAudio = document.getElementById('tacobell');
   
   
   function playFahhh() {
@@ -217,6 +221,9 @@
   }
   function playHead() {
     headAudio.play();
+  }
+  function playTacobell() {
+    tacobellAudio.play();
   }
   
   
