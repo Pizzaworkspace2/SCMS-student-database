@@ -87,6 +87,12 @@
   <button class="button row" onclick="playOgh()">Oh great heavens</button>
 <audio id="ogh" src="ogh.mp3"></audio>
 
+  <button class="button row" onclick="playSus()">Among Us round start</button>
+<audio id="sus" src="sus.mp3"></audio>
+
+
+  
+
 
 
 <script>
@@ -117,6 +123,7 @@
   const bruhAudio = document.getElementById('bruh');
   const rarAudio = document.getElementById('rar');
   const oghAudio = document.getElementById('ogh');
+  const susAudio = document.getElementById('sus');
   
   
   function playFahhh() {
@@ -200,6 +207,9 @@
   }
    function playOgh() {
     oghAudio.play();
+  }
+  function playSus() {
+    susAudio.play();
   }
   
   
